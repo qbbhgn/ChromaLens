@@ -1,0 +1,28 @@
+{
+  "name": "chromalens",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AI 配色验证与调色工具 — 生成、验证和微调 UI 配色方案",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vueuse/core": "^12.7.0",
+    "chroma-js": "^3.1.2",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@types/chroma-js": "^3.1.1",
+    "@types/node": "^26.1.1",
+    "@vitejs/plugin-vue": "^5.2.3",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17",
+    "typescript": "~5.7.3",
+    "vite": "^6.3.1",
+    "vue-tsc": "^2.2.8"
+  }
+}
