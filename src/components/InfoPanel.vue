@@ -46,13 +46,6 @@ const roleLabels: Record<keyof ColorPalette, string> = {
   background: '背景色',
 }
 
-/** 导出格式选项 */
-const exportOptions: { format: ExportFormat; label: string }[] = [
-  { format: 'css-vars', label: 'CSS 变量' },
-  { format: 'tailwind', label: 'Tailwind' },
-  { format: 'figma', label: 'Figma' },
-]
-
 /** 对比度级别对应的样式 */
 function contrastBadgeClass(level: string): string {
   if (level === 'pass-aaa') return 'bg-green-100 text-green-700'

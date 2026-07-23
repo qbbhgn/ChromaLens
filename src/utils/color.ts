@@ -19,7 +19,7 @@ import type {
 
 /** 判定字符串是否为合法 HEX 色值（支持 3/6 位，可选 # 前缀） */
 export function isValidHex(value: string): boolean {
-  return chroma.valid(value, 'hex')
+  return chroma.valid(value)
 }
 
 /* ───────── 格式转换 ───────── */

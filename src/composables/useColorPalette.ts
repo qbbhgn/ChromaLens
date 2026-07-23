@@ -4,7 +4,7 @@
  * 集中管理配色方案的生成、微调、对比度检测、色盲模拟、导出等所有状态与操作。
  */
 
-import { ref, computed, watch } from 'vue'
+import { ref, computed } from 'vue'
 import type {
   ColorPalette,
   ColorBlindType,

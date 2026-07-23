@@ -19,7 +19,6 @@ const {
   styleDescription,
   isLoading,
   colorBlindMode,
-  apiKey,
   toast,
   isPanelOpen,
   contrastResults,
