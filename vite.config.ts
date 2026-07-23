@@ -13,4 +13,6 @@ export default defineConfig({
     port: 3000,
     open: true,
   },
+  // 这里改成你的仓库名，前后都要有斜杠
+  base: '/ChromaLens/',
 })
