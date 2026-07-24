@@ -6,10 +6,12 @@ ChromaLens 是一个纯前端单页应用，帮助设计师和开发者快速生
 
 ![ChromaLens 演示](assets/ChromaLens演示.gif)
 
-## 在线体验dome
+## 在线体验
 
 [https://qbbhgn.github.io/ChromaLens/](https://qbbhgn.github.io/ChromaLens/)
 
 ## License
 
-MIT
+[CC BY-NC 4.0](LICENSE) — 署名-非商业性使用 4.0 国际
+
+Made with ❤️ by [添碗](https://github.com/qbbhgn)
