@@ -61,6 +61,19 @@ svg *,
   animation: fadeInUp 0.3s ease forwards;
 }
 
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.animate-slide-in-left {
+  animation: slideInLeft 0.25s ease-out forwards;
+}
+
 /* ── Toast 动画 ── */
 @keyframes toastIn {
   from {
